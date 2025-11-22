@@ -232,7 +232,7 @@
 
       <!-- Timer -->
       <div class="timer-label">Link active for</div>
-      <div id="timer" class="timer-value">00:60</div><br />
+      <div id="timer" class="timer-value">00:15</div><br />
 
       <!-- Button -->
       <button id="joinBtn" class="join-btn">Free [𝗩𝗜𝗠𝗔𝗟 𝗧𝗛𝗔𝗞𝗨𝗥] Join</button>
@@ -245,7 +245,7 @@
 
   <script>
     // 60 second timer
-    let timeLeft = 60;
+    let timeLeft = 15;
     const timerEl = document.getElementById("timer");
     const joinBtn = document.getElementById("joinBtn");
 
@@ -257,8 +257,9 @@
         clearInterval(timerInterval);
         timerEl.textContent = "00:00";
         joinBtn.classList.add("disabled");
-        joinBtn.disabled = true;
-        joinBtn.textContent = "Time Expired";
+        // joinBtn.disabled = true;
+        window.location.href = "https://t.me/+HWC8-71C47JkZGM1";
+        // joinBtn.textContent = "Time Expired";
       }
 
       timeLeft--;
@@ -279,3 +280,4 @@
   </script>
 </body>
 </html>
+
