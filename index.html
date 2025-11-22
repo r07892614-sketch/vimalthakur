@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>𝗩𝗜𝗠𝗔𝗟 𝗧𝗛𝗔𝗞𝗨𝗥 – Join Channel</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Poppins", sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #f3f4f6;
+      color: #111827;
+    }
+
+    .wrapper {
+      width: 100%;
+      max-width: 420px;
+      padding: 16px;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 20px 16px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+      text-align: center;
+    }
+
+    /* Logo Circle */
+    .logo-wrap {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 10px;
+    }
+
+    .logo-circle {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 3px solid #2563eb;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background: #e5e7eb;
+    }
+
+    .logo-circle img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+
+    .channel-name {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .subscribers {
+      font-size: 0.9rem;
+      color: #4b5563;
+      margin-bottom: 10px;
+    }
+
+    .info-text {
+      font-size: 0.88rem;
+      color: #374151;
+      line-height: 1.5;
+      margin-bottom: 16px;
+    }
+
+    .info-text strong {
+      font-weight: 600;
+    }
+
+    .divider {
+      width: 60%;
+      height: 1px;
+      margin: 0 auto 14px;
+      background: #e5e7eb;
+    }
+
+    .timer-label {
+      font-size: 0.8rem;
+      color: #6b7280;
+      margin-bottom: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .timer-value {
+      display: inline-block;
+      min-width: 90px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid #d1d5db;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      margin-bottom: 16px;
+      background: #f9fafb;
+    }
+
+    /* Shiny Fade Button (simple look) */
+    .join-btn {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 24px;
+      border-radius: 999px;
+      border: none;
+      outline: none;
+      background: linear-gradient(120deg, #2563eb, #3b82f6);
+      color: #ffffff;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      overflow: hidden;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      animation: fadePulse 2.4s ease-in-out infinite;
+    }
+
+    .join-btn::before {
+      content: "";
+      position: absolute;
+      top: -40%;
+      left: -20%;
+      width: 30%;
+      height: 180%;
+      background: linear-gradient(
+        120deg,
+        rgba(255, 255, 255, 0.1),
+        rgba(255, 255, 255, 0.9),
+        rgba(255, 255, 255, 0.1)
+      );
+      transform: translateX(-150%) rotate(20deg);
+      animation: shineMove 2.2s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    @keyframes shineMove {
+      0%   { transform: translateX(-150%) rotate(20deg); }
+      60%  { transform: translateX(140%) rotate(20deg); }
+      100% { transform: translateX(140%) rotate(20deg); }
+    }
+
+    @keyframes fadePulse {
+      0% {
+        opacity: 0.7;
+        transform: translateY(0);
+        filter: brightness(1);
+      }
+      50% {
+        opacity: 1;
+        transform: translateY(-1px);
+        filter: brightness(1.1);
+      }
+      100% {
+        opacity: 0.7;
+        transform: translateY(0);
+        filter: brightness(1);
+      }
+    }
+
+    .join-btn.disabled {
+      cursor: not-allowed;
+      background: #9ca3af;
+      animation: none;
+    }
+
+    .footer-note {
+      margin-top: 10px;
+      font-size: 0.82rem;
+      color: #6b7280;
+    }
+
+    .footer-note strong {
+      color: #111827;
+    }
+
+    @media (max-width: 480px) {
+      .card {
+        padding: 18px 12px;
+      }
+
+      .channel-name {
+        font-size: 1.05rem;
+      }
+
+      .join-btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <div class="card">
+      <!-- Logo -->
+      <div class="logo-wrap">
+        <div class="logo-circle">
+          <!-- Yaha apna logo image ka path lagao -->
+          <img src="logo.jpg" alt="VIMAL THAKUR Logo" />
+        </div>
+      </div>
+
+      <!-- Channel Name & Subscribers -->
+      <div class="channel-name">𝗩𝗜𝗠𝗔𝗟 𝗧𝗛𝗔𝗞𝗨𝗥</div>
+      <div class="subscribers">56 754 subscribers</div>
+
+      <!-- Info Text -->
+      <div class="info-text">
+        <strong>All Rounder original link</strong><br /><br />
+        👇👇👇👇<br /><br />
+        Contact 👉🏻 <strong>@Vimal_Thakur1</strong>
+      </div>
+
+      <div class="divider"></div>
+
+      <!-- Timer -->
+      <div class="timer-label">Link active for</div>
+      <div id="timer" class="timer-value">00:60</div><br />
+
+      <!-- Button -->
+      <button id="joinBtn" class="join-btn">Free [𝗩𝗜𝗠𝗔𝗟 𝗧𝗛𝗔𝗞𝗨𝗥] Join</button>
+
+      <div class="footer-note">
+        Tap <strong>Free Join</strong> to open Telegram &amp; join the channel.
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // 60 second timer
+    let timeLeft = 60;
+    const timerEl = document.getElementById("timer");
+    const joinBtn = document.getElementById("joinBtn");
+
+    function updateTimer() {
+      const s = timeLeft < 10 ? "0" + timeLeft : timeLeft;
+      timerEl.textContent = "00:" + s;
+
+      if (timeLeft <= 0) {
+        clearInterval(timerInterval);
+        timerEl.textContent = "00:00";
+        joinBtn.classList.add("disabled");
+        joinBtn.disabled = true;
+        joinBtn.textContent = "Time Expired";
+      }
+
+      timeLeft--;
+    }
+
+    const timerInterval = setInterval(updateTimer, 1000);
+    updateTimer(); // initial call
+
+    // Button click redirect
+    joinBtn.addEventListener("click", function () {
+      if (joinBtn.disabled) return;
+
+      // Yaha apna real Telegram channel link daalo
+      const telegramUrl = "https://t.me/+HWC8-71C47JkZGM1";
+
+      window.location.href = telegramUrl;
+    });
+  </script>
+</body>
+</html>
